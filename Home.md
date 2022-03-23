@@ -1,4 +1,6 @@
-Description of the Project
+****# Description of the Project****
+
+
 E-Kaly est une société de livraison qui permet de commander des plats dans divers restaurants et de
 se faire livrer à l’endroit qu’on veut.
 E-Kaly veut mettre en place un site e-kaly.com qui permet
