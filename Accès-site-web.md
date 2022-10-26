@@ -6,5 +6,5 @@ Voici les différents profils utilisateurs:
 Cependant on peut toujours créer des comptes clients via l'appli
 - Restaurant: restaurant1.ekaly@yopmail.com,restaurant2.ekaly@yopmail.com,restaurant3.ekaly@yopmail.com,restaurant4.ekaly@yopmail.com
 On peut gérer les restaurants via le compte admin
--Livreur: livreur1.ekaly@yopmail.com, livreur2.ekaly@yopmail.com
+- Livreur: livreur1.ekaly@yopmail.com, livreur2.ekaly@yopmail.com
 On peut gérer les livreurs via le compte admin
